@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f3f4f6; /* bg-gray-50 */
+  }
+}
+
+@layer components {
+  .btn-primary {
+    background-color: #1677ff; /* bg-primary */
+    color: white;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 200ms;
+  }
+  
+  .btn-primary:hover {
+    background-color: #1677ffcc; /* hover:bg-primary/90 */
+  }
+  
+  .btn-secondary {
+    background-color: white;
+    color: #111827; /* text-gray-900 */
+    border: 1px solid #d1d5db; /* border-gray-300 */
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 200ms;
+  }
+  
+  .btn-secondary:hover {
+    background-color: #f9fafb; /* hover:bg-gray-50 */
+  }
+  
+  .btn-danger {
+    background-color: #dc2626; /* bg-red-600 */
+    color: white;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 200ms;
+  }
+  
+  .btn-danger:hover {
+    background-color: #b91c1c; /* hover:bg-red-700 */
+  }
+  
+  .btn-success {
+    background-color: #16a34a; /* bg-green-600 */
+    color: white;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 200ms;
+  }
+  
+  .btn-success:hover {
+    background-color: #15803d; /* hover:bg-green-700 */
+  }
+  
+  .card {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb; /* border-gray-200 */
+  }
+  
+  .input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #d1d5db; /* border-gray-300 */
+    border-radius: 0.5rem;
+    outline: none;
+    transition: border-color 200ms;
+  }
+  
+  .input:focus {
+    border-color: #1677ff; /* focus:ring-2 focus:ring-primary focus:border-transparent */
+    box-shadow: 0 0 0 3px rgba(22, 119, 255, 0.1);
+  }
+  
+  .table-container {
+    background-color: white;
+    border-radius: 0.5rem;
+    border: 1px solid #e5e7eb; /* border-gray-200 */
+    overflow: hidden;
+  }
+}
